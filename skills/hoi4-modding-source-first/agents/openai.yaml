@@ -1,0 +1,4 @@
+interface:
+  display_name: "HOI4 Modding"
+  short_description: "HOI4 modding with strict vanilla source-first workflow."
+  default_prompt: "Use vanilla Hearts of Iron IV files as the first reference, then implement minimal compatible mod changes."
